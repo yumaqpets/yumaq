@@ -1,0 +1,129 @@
+// use prisma-8
+
+// ─── Enumlar ────────────────────────────────────────────────────────────────
+// Prisma 8-də enumlar `@@type` ilə kodek təyin edir; planner CHECK constraint yaradır.
+
+enum AppointmentStatus {
+  @@type("pg/text@1")
+  pending   = "pending"
+  confirmed = "confirmed"
+  cancelled = "cancelled"
+  completed = "completed"
+}
+
+enum ContactSource {
+  @@type("pg/text@1")
+  web       = "web"
+  phone     = "phone"
+  instagram = "instagram"
+}
+
+// ─── Admin ──────────────────────────────────────────────────────────────────
+
+model AdminUser {
+  id        String @id @onCreate(uuid(7))
+  email     String @unique
+  name      String?
+  password  String
+  role      String @default("admin")
+
+  createdAt temporal.CreatedAt
+  updatedAt temporal.UpdatedAt
+}
+
+// ─── Xidmətlər ──────────────────────────────────────────────────────────────
+
+model Service {
+  id          String                        @id @onCreate(uuid(7))
+  name        String
+  slug        String                        @unique
+  description String?
+  price       Decimal(precision: 10, scale: 2)?
+  durationMin Int?
+  image       String?
+  active      Boolean                       @default(true)
+  order       Int                           @default(0)
+
+  createdAt   temporal.CreatedAt
+  updatedAt   temporal.UpdatedAt
+
+  appointments Appointment[]
+
+  @@index([active, order])
+}
+
+// ─── Rezervasiyalar ─────────────────────────────────────────────────────────
+// Qeyd: saytda rezervasiya formu YOXDUR (xarici linkə yönləndirilir).
+// Bu cədvəl xarici platformadan gələcək / əl ilə daxil ediləcək qeydlər üçündür.
+
+model Appointment {
+  id        String            @id @onCreate(uuid(7))
+  name      String
+  email     String
+  phone     String?
+  petName   String?
+  petType   String?
+
+  serviceId String?
+  service   Service?          @relation(fields: [serviceId], references: [id], onDelete: SetNull)
+
+  date      DateTime
+  timeSlot  String
+  notes     String?
+  status    AppointmentStatus @default(pending)
+  source    ContactSource     @default(web)
+
+  createdAt temporal.CreatedAt
+  updatedAt temporal.UpdatedAt
+
+  @@index([date, timeSlot])
+  @@index([email])
+  @@index([status])
+}
+
+// ─── Qalereya ───────────────────────────────────────────────────────────────
+
+model Gallery {
+  id        String   @id @onCreate(uuid(7))
+  title     String?
+  imageUrl  String
+  category  String?
+  order     Int      @default(0)
+  active    Boolean  @default(true)
+  createdAt temporal.CreatedAt
+}
+
+// ─── Rəylər ─────────────────────────────────────────────────────────────────
+
+model Testimonial {
+  id        String   @id @onCreate(uuid(7))
+  name      String
+  role      String?
+  content   String
+  rating    Int      @default(5)
+  imageUrl  String?
+  active    Boolean  @default(true)
+  order     Int      @default(0)
+  createdAt temporal.CreatedAt
+}
+
+// ─── Əlaqə mesajları ────────────────────────────────────────────────────────
+
+model Contact {
+  id        String   @id @onCreate(uuid(7))
+  name      String
+  email     String
+  phone     String?
+  message   String
+  read      Boolean  @default(false)
+  createdAt temporal.CreatedAt
+}
+
+// ─── Sayt parametrləri (key/value) ──────────────────────────────────────────
+
+model Settings {
+  id    String  @id @onCreate(uuid(7))
+  key   String  @unique
+  value String?
+  type  String  @default("string")
+}
