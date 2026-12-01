@@ -1,0 +1,118 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "İt grooming Bakıda: yuma, saç kəsimi və tam baxım",
+    "description": "Bakıda it grooming salonu: yuma, saç kəsimi, dırnaq və qulaq baxımı, bala üçün ilk baxım. 20 AZN-dən. Sertifikatlı groomerlər, onlayn rezerv.",
+    "url": "https://yumaqpets.az/xidmetler/it-grooming",
+    "inLanguage": "az",
+    "isPartOf": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/yuma-ve-fircalama"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/tam-grooming"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/sac-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/dirnaq-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/qulaq-temizlenmesi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/ilk-baxim"
+        }
+      ]
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Bakıda it grooming neçəyədir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yumaq salonunda it üçün baxım 20 AZN-dən (yuma və fırçalama), tam grooming isə 40 AZN-dən başlayır. Dəqiq qiymət itin ölçüsünə və tükünün vəziyyətinə görə dəyişir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Full Grooming nələri əhatə edir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yuma, qurutma, saç kəsimi, dırnaq kəsimi, qulaq təmizlənməsi və bandana. Proses təxminən 90 dəqiqə çəkir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "İtimi nə qədər tez-tez groomerə aparmalıyam?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tük növündən asılıdır. Qıvrım və uzun ipək tüklü cinslərdə (məsələn, pudel, maltese) təxminən 4–6 həftədə bir, ikiqat tüklü cinslərdə (məsələn, pomeranian) təxminən 6–8 həftədə bir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Bala iti nə vaxt ilk dəfə groomerə gətirmək olar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "6 aya qədər balalar üçün \"İlk baxım\" xidmətimiz var. Baytarın təsdiq etdiyi peyvənd cədvəlini nəzərə alaraq vaxt seçin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Rezerv necə edilir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Onlayn rezerv formasında xidməti, tarixi və saatı seçirsiniz, ya da **+994 55 391 65 25** nömrəsinə zəng edirsiniz."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "İtlər üçün",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming"
+      }
+    ]
+  }
+]

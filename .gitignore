@@ -46,3 +46,11 @@ dist/
 # local postgres (dev) — embedded-postgres data klasteri
 /.pgdata/
 /.pgpwfile
+
+# Netlify local deploy keşi — yerli, GitHub-a getməsin
+/.netlify/
+
+# Yerli CRM mockup (yalnız tərtibat sınağı, sayılmış deyil)
+/crm-mockup*.png
+/crm-mockup.html
+

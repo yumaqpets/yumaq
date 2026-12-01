@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "İt dırnaq kəsimi Bakıda",
+    "serviceType": "İt grooming: dırnaq kəsimi",
+    "description": "Bakıda it dırnaq kəsimi: təhlükəsiz və stressiz, dırnaqların hamarlanması daxildir. 12 AZN-dən, 15 dəq. Onlayn rezerv edin.",
+    "url": "https://yumaqpets.az/xidmetler/it-grooming/dirnaq-kesimi",
+    "provider": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Bakı"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "AZN",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 12,
+        "priceCurrency": "AZN"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "İtin dırnağı nə qədər tez-tez kəsilməlidir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 3–4 həftədə bir, itin aktivliyindən və gəzdiyi səthdən asılı olaraq dəyişir. Dırnaq yeriş zamanı döşəməyə dəyirsə, kəsmək vaxtıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dırnaq kəsimi itə ağrı verirmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Düzgün edildikdə yox. Ağrı yalnız qan damarına toxunulduqda olur, buna görə təcrübəli groomer daha etibarlıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Evdə kəsmək olarmı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mümkündür, amma tünd dırnaqlarda risk var. Təcrübəniz yoxdursa, groomerə müraciət etmək daha təhlükəsizdir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Neçə vaxt aparır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 15 dəqiqə."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "İtlər üçün",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Dırnaq kəsimi",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming/dirnaq-kesimi"
+      }
+    ]
+  }
+]

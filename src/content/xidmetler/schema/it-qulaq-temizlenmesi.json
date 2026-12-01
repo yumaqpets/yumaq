@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "İt qulaq təmizlənməsi Bakıda",
+    "serviceType": "İt grooming: qulaq təmizlənməsi",
+    "description": "Bakıda it qulaq təmizlənməsi: həssas və təhlükəsiz təmizlik, infeksiyaların qarşısının alınmasına dəstək. 10 AZN-dən, 10 dəq. Onlayn rezerv.",
+    "url": "https://yumaqpets.az/xidmetler/it-grooming/qulaq-temizlenmesi",
+    "provider": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Bakı"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "AZN",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 10,
+        "priceCurrency": "AZN"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "İtin qulağını nə qədər tez-tez təmizləmək lazımdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "İtdən asılıdır. Sağlam qulaqlarda tez-tez təmizlik lazım olmaya bilər. Sallaq qulaqlı cinslərdə mütəmadi yoxlama məsləhətdir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qulaq təmizliyi infeksiyanı müalicə edirmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Xeyr. Bu gigiyenik xidmətdir. Qulaqda güclü qoxu, tünd axıntı, qızartı, itin başını tez-tez silkələməsi və ya qaşıması baytar yoxlaması tələb edən əlamətlərdir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Evdə qulağı necə təmizləmək olar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yalnız xarici hissəni itə uyğun vasitə ilə silmək olar. Qulaq kanalının içinə çubuq soxmaq təhlükəlidir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Neçə vaxt aparır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 10 dəqiqə."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "İtlər üçün",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Qulaq təmizlənməsi",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming/qulaq-temizlenmesi"
+      }
+    ]
+  }
+]

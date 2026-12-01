@@ -1,10 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 
 type Status = "idle" | "sending" | "ok" | "error";
 
 export function ContactForm() {
+  const t = useTranslations();
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
 
@@ -26,16 +28,16 @@ export function ContactForm() {
 
       if (!res.ok) {
         setStatus("error");
-        setMessage(json.error ?? "Mesaj göndərilə bilmədi.");
+        setMessage(json.error ?? t("contact.error"));
         return;
       }
 
       setStatus("ok");
-      setMessage("Təşəkkürlər! Mesajınız göndərildi, tezliklə əlaqə saxlayacağıq.");
+      setMessage(t("contact.success"));
       form.reset();
     } catch {
       setStatus("error");
-      setMessage("Şəbəkə xətası — bir az sonra yenidən cəhd edin.");
+      setMessage(t("contact.netError"));
     }
   }
 
@@ -47,13 +49,13 @@ export function ContactForm() {
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="grid gap-1.5">
           <span className="text-xs font-semibold uppercase tracking-wide text-brand-navy/60">
-            Ad
+            {t("contact.name")}
           </span>
-          <input name="name" required minLength={2} className={field} placeholder="Adınız" />
+          <input name="name" required minLength={2} className={field} placeholder={t("contact.name")} />
         </label>
         <label className="grid gap-1.5">
           <span className="text-xs font-semibold uppercase tracking-wide text-brand-navy/60">
-            E-poçt
+            {t("contact.email")}
           </span>
           <input
             name="email"
@@ -67,14 +69,14 @@ export function ContactForm() {
 
       <label className="grid gap-1.5">
         <span className="text-xs font-semibold uppercase tracking-wide text-brand-navy/60">
-          Telefon (istəyə bağlı)
+          {t("contact.phone")}
         </span>
         <input name="phone" className={field} placeholder="+994 ..." />
       </label>
 
       <label className="grid gap-1.5">
         <span className="text-xs font-semibold uppercase tracking-wide text-brand-navy/60">
-          Mesaj
+          {t("contact.message")}
         </span>
         <textarea
           name="message"
@@ -82,7 +84,7 @@ export function ContactForm() {
           minLength={5}
           rows={4}
           className={field}
-          placeholder="Heyvanınız haqqında bir neçə söz..."
+          placeholder={t("contact.message")}
         />
       </label>
 
@@ -91,7 +93,7 @@ export function ContactForm() {
         disabled={status === "sending"}
         className="justify-self-start rounded-full bg-brand-orange px-7 py-3 text-sm font-semibold text-white transition hover:brightness-110 disabled:opacity-60"
       >
-        {status === "sending" ? "Göndərilir..." : "Mesaj göndər"}
+        {status === "sending" ? t("contact.sending") : t("contact.submit")}
       </button>
 
       {message && (

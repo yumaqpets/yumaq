@@ -1,0 +1,144 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Grooming xidmətləri Bakıda: it və pişik üçün",
+    "description": "Bakıda it və pişik grooming xidmətləri: yuma, saç kəsimi, dırnaq və qulaq baxımı, ilk baxım. 10 AZN-dən. Sertifikatlı groomerlər, onlayn rezerv.",
+    "url": "https://yumaqpets.az/xidmetler",
+    "inLanguage": "az",
+    "isPartOf": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/yuma-ve-fircalama"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/yuma-ve-fircalama"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/tam-grooming"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/tam-grooming"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/sac-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/sac-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/dirnaq-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/dirnaq-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/qulaq-temizlenmesi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/qulaq-temizlenmesi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "url": "https://yumaqpets.az/xidmetler/it-grooming/ilk-baxim"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/ilk-baxim"
+        }
+      ]
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Bakıda grooming xidmətləri neçəyədir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yumaq salonunda xidmətlər 10 AZN-dən (qulaq təmizlənməsi) başlayır. Yuma və fırçalama 20 AZN-dən, tam grooming isə 40 AZN-dən başlayır. Dəqiq qiymət heyvanın ölçüsündən və tükünün vəziyyətindən asılıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "İt və pişik üçün xidmətlər fərqlidirmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Xidmət növləri oxşardır, amma yanaşma fərqlidir. Pişiklər suya və stresə daha həssasdır, itlərdə isə cinsə görə kəsim və tük qulluğu daha geniş rol oynayır. Buna görə hər heyvan üçün ayrı səhifə hazırlanıb."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Rezerv necə edilir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Onlayn rezerv formasında xidməti, tarixi və saatı seçirsiniz, ya da **+994 55 391 65 25** nömrəsinə zəng edirsiniz."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Salon harada yerləşir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ceyhun Hacıbəyli küç. 96, Bakı. Hər gün 11:00–20:00."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      }
+    ]
+  }
+]

@@ -1,4 +1,5 @@
 import { RESERVE_URL } from "@/lib/site";
+import { getTranslations } from "next-intl/server";
 
 type Variant = "nav" | "hero" | "band";
 
@@ -15,22 +16,30 @@ const variants: Record<Variant, string> = {
 };
 
 /**
- * "Rezerv Et" CTA-sı.
+ * "Rezerv Et" CTA-sı (dilə uyğun: Rezerv Et / Book Now / Записаться).
  *
- * Bu komponent saytdakı YEGANƏ rezervasiya giriş nöqtəsidir. `/reserve` kimi
- * daxili səhifə YOXDUR — `RESERVE_URL` xarici platformaya gedir və yeni
- * tabda açılır. Yeni "Rezerv" düyməsi lazım olsa, bu komponentdən istifadə et,
- * `<a href>`-i əl ilə yazma.
+ * Bu komponent saytdakı YEGANƏ rezervasiya giriş nöqtəsidir. `RESERVE_URL`
+ * xarici rezervasiya platformasına (Rezneed) gedir və yeni tabda açılır.
+ * Yeni "Rezerv" düyməsi lazım olsa, bu komponentdən istifadə et, `<a href>`-i
+ * əl ilə yazma.
  */
-export function ReserveButton({
+export async function ReserveButton({
   variant = "nav",
-  label = "Rezerv Et",
+  label,
   className = "",
 }: {
   variant?: Variant;
   label?: string;
   className?: string;
 }) {
+  let t: string | undefined;
+  try {
+    const tr = await getTranslations("nav");
+    t = tr("book");
+  } catch {
+    t = undefined;
+  }
+  const text = label ?? t ?? "Rezerv Et";
   return (
     <a
       href={RESERVE_URL}
@@ -38,7 +47,7 @@ export function ReserveButton({
       rel="noopener noreferrer"
       className={`${base} ${variants[variant]} ${className}`.trim()}
     >
-      {label}
+      {text}
       <span aria-hidden="true">›</span>
     </a>
   );

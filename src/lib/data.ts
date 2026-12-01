@@ -32,6 +32,16 @@ export type SettingsRow = {
   value: string | null;
 };
 
+export type BlogRow = {
+  id: string;
+  title: string;
+  slug: string;
+  excerpt: string | null;
+  imageUrl: string | null;
+  author: string | null;
+  publishedAt: string;
+};
+
 /**
  * Bazadan oxuma köməkçiləri.
  *
@@ -91,6 +101,77 @@ export async function getTestimonials(): Promise<TestimonialRow[]> {
   } catch (error) {
     console.error("[data] getTestimonials uğursuz:", error);
     return [];
+  }
+}
+
+export async function getBlogPosts(locale = "az"): Promise<BlogRow[]> {
+  await connection();
+  try {
+    const rows = await db.orm.public.BlogPost.where({ active: true }).all();
+    // Tərcümələri çəkib locale-a görə birləşdirək (az → əsas content).
+    let trs: Record<string, any> = {};
+    let translations: { postId: string; locale: string; title: string; excerpt: string | null; content: string }[] = [];
+    try {
+      translations = await db.orm.public.BlogPostTranslation.all();
+    } catch {
+      translations = [];
+    }
+    if (locale !== "az" && translations.length) {
+      trs = Object.fromEntries(
+        translations.filter((t) => t.locale === locale && (t as { content?: string }).content)
+          .map((t) => [t.postId, t as any]),
+      );
+    }
+    return rows
+      .map((r) => {
+        const tr = locale !== "az" ? trs[r.id] : undefined;
+        return {
+          id: r.id,
+          title: tr?.title ?? r.title,
+          slug: r.slug,
+          excerpt: tr?.excerpt ?? r.excerpt,
+          imageUrl: r.imageUrl,
+          author: r.author,
+          publishedAt: r.publishedAt.toString(),
+        };
+      })
+      .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+  } catch (error) {
+    console.error("[data] getBlogPosts uğursuz:", error);
+    return [];
+  }
+}
+
+export async function getBlogPost(slug: string, locale = "az") {
+  await connection();
+  try {
+    const r = await db.orm.public.BlogPost.where({ slug, active: true }).first();
+    if (!r) return null;
+    // EN/RU üçün tərcüməni tap
+    let tr: { title?: string; excerpt?: string | null; content?: string; seoTitle?: string | null; seoDescription?: string | null } | undefined;
+    if (locale !== "az") {
+      try {
+        const found = await db.orm.public.BlogPostTranslation.where({ postId: r.id, locale }).first();
+        if (found?.content) tr = found;
+      } catch {
+        tr = undefined;
+      }
+    }
+    return {
+      id: r.id,
+      title: tr?.title ?? r.title,
+      slug: r.slug,
+      excerpt: tr?.excerpt ?? r.excerpt,
+      content: (tr?.content as string) ?? r.content,
+      imageUrl: r.imageUrl,
+      author: r.author,
+      publishedAt: r.publishedAt.toString(),
+      seoTitle: tr?.seoTitle ?? r.seoTitle,
+      seoDescription: tr?.seoDescription ?? r.seoDescription,
+    };
+  } catch (error) {
+    console.error("[data] getBlogPost uğursuz:", error);
+    return null;
   }
 }
 

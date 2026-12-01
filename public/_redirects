@@ -1,0 +1,3 @@
+# www → apex single 301 (Netlify host redirect)
+http://www.yumaqpets.az/*  https://yumaqpets.az/:splat  301!
+https://www.yumaqpets.az/*  https://yumaqpets.az/:splat  301!

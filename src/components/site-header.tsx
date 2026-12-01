@@ -1,37 +1,61 @@
-import { NAV_LINKS, site } from "@/lib/site";
+import { site } from "@/lib/site";
+import { getLocale, getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { ReserveButton } from "@/components/reserve-button";
+import { SocialLinks } from "@/components/social-links";
+import { LocaleSwitcher } from "@/components/locale-switcher";
+import { MobileMenu } from "@/components/mobile-menu";
+import { ServicesDropdown } from "@/components/services-dropdown";
 
-/**
- * Sayt başlığı (naviqasiya).
- *
- * TODO(təsdiq): naviqasiya etiketləri Figma-dan dəqiq oxunmadı — hazırda ilkin
- * dizaynın etiketləri istifadə olunur. Təsdiqdən sonra `NAV_LINKS`-i yenilə.
- */
-export function SiteHeader() {
+export async function SiteHeader() {
+  const t = await getTranslations();
+  const locale = await getLocale();
+  const nav = [
+    { href: "/#nece-isleyir", key: "nav.how" },
+    { href: "/#qalereya", key: "nav.gallery" },
+    { href: "/#reyler", key: "nav.reviews" },
+    { href: "/blog", key: "nav.blog" },
+    { href: "/#elaqe", key: "nav.contact" },
+  ];
+
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-brand-navy/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-brand-navy/95 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-[1200px] items-center justify-between gap-6 px-5">
-        <a href="/" className="text-2xl font-bold tracking-tight text-white">
-          {site.brand.slice(0, -1)}
-          <span className="text-brand-teal">.</span>
-        </a>
+        <div className="flex items-center gap-6">
+          <a href="/" className="flex items-center" aria-label={site.name}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/yumaq-logo.png"
+              alt={`${site.name}`}
+              className="h-12 w-auto"
+              width={253}
+              height={96}
+            />
+          </a>
+          <SocialLinks className="hidden md:flex" />
+        </div>
 
-        <nav aria-label="Əsas naviqasiya" className="hidden lg:block">
-          <ul className="flex items-center gap-8">
-            {NAV_LINKS.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className="text-sm font-medium text-white/75 transition hover:text-white"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <div className="flex items-center gap-4">
+          <nav aria-label={t("nav.home")} className="hidden lg:block">
+            <ul className="flex items-center gap-6">
+              <ServicesDropdown label={t("nav.services")} locale={locale} />
+              {nav.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm font-medium text-white/75 transition hover:text-white"
+                  >
+                    {t(link.key)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
-        <ReserveButton variant="nav" label="Rezerv Et" />
+          <LocaleSwitcher className="hidden md:flex" />
+          <ReserveButton variant="nav" className="hidden sm:inline-flex" />
+          <div className="lg:hidden"><MobileMenu nav={nav} /></div>
+        </div>
       </div>
     </header>
   );

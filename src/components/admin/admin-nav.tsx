@@ -4,18 +4,25 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { signOut } from "next-auth/react";
 import { useRouter } from "next/navigation";
-import { LayoutDashboard, Scissors, Image as ImageIcon, MessageSquare, LogOut } from "lucide-react";
+import { LayoutDashboard, Scissors, Image as ImageIcon, MessageSquare, Newspaper, LogOut, CalendarDays } from "lucide-react";
 
 const links = [
   { href: "/admin", label: "İdarə paneli", icon: LayoutDashboard },
+  { href: "/admin/calendar", label: "Təqvim", icon: CalendarDays },
   { href: "/admin/services", label: "Xidmətlər", icon: Scissors },
+  { href: "/admin/blog", label: "Blog", icon: Newspaper },
   { href: "/admin/gallery", label: "Qalereya", icon: ImageIcon },
   { href: "/admin/messages", label: "Mesajlar", icon: MessageSquare },
 ];
 
-export function AdminNav({ email }: { email: string }) {
+export function AdminNav({ email, role = "admin" }: { email: string; role?: string }) {
   const pathname = usePathname();
   const router = useRouter();
+
+  // Groomer yalnız öz təqvimini görür
+  const visible = role === "groomer"
+    ? [{ href: "/admin/calendar", label: "Təqvim", icon: CalendarDays }]
+    : links;
 
   return (
     <header className="border-b border-slate-200 bg-white">
@@ -25,7 +32,7 @@ export function AdminNav({ email }: { email: string }) {
             Yumaq <span className="text-brand-orange">Admin</span>
           </Link>
           <nav className="hidden items-center gap-1 sm:flex">
-            {links.map((l) => {
+            {visible.map((l) => {
               const active = pathname === l.href;
               const Icon = l.icon;
               return (

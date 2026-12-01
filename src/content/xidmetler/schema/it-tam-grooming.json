@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "İt tam grooming Bakıda",
+    "serviceType": "İt grooming: tam grooming",
+    "description": "Bakıda it üçün tam grooming: yuma, qurutma, saç kəsimi, dırnaq və qulaq baxımı. 40 AZN-dən, 90 dəq. Sertifikatlı groomerlər, onlayn rezerv.",
+    "url": "https://yumaqpets.az/xidmetler/it-grooming/tam-grooming",
+    "provider": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Bakı"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "AZN",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 40,
+        "priceCurrency": "AZN"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Tam grooming neçə vaxt aparır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 90 dəqiqə. Tükün uzunluğu və düyünlənmə dərəcəsindən asılı olaraq dəyişə bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qiymət nədən asılıdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "40 AZN-dən başlayır. Dəqiq məbləğ itin ölçüsündən, tükün sıxlığından və vəziyyətindən asılıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Tam groomingi nə qədər tez-tez etdirmək lazımdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tük növünə görə təxminən 4–8 həftədə bir. Qıvrım və uzun tüklü cinslər daha tez-tez baxım tələb edir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hansı cinslər üçün uyğundur?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Müxtəlif cinslər üçün. Rezerv zamanı cinsi qeyd edin, groomer baxımın mümkünlüyünü və qiymətini dəqiqləşdirəcək."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "İtlər üçün",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Tam grooming",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming/tam-grooming"
+      }
+    ]
+  }
+]

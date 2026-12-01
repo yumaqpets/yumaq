@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "Ana səhifə",
+    "services": "Xidmətlər",
+    "how": "Necə İşləyir",
+    "gallery": "Qalereya",
+    "reviews": "Rəylər",
+    "blog": "Blog",
+    "contact": "Əlaqə",
+    "book": "Rezerv Et",
+    "menu": "Menyu",
+    "close": "Bağla",
+    "language": "Dil"
+  },
+  "xidmetlerNav": {
+    "dogs": "İtlər üçün",
+    "cats": "Pişiklər üçün",
+    "bath": "Yuma və fırçalama",
+    "full": "Tam grooming",
+    "cut": "Saç kəsimi",
+    "nails": "Dırnaq kəsimi",
+    "ears": "Qulaq təmizlənməsi",
+    "first": "İlk baxım"
+  },
+  "hero": {
+    "badge": "Bakıda it və pişik grooming salonu",
+    "titlePart1": "Bakıda it və pişik",
+    "titleAccent": "grooming salonu",
+    "titlePart2": "— ev heyvanınız ən yaxşısını haqq edir.",
+    "subtext": "Bakının ürəyində, ev heyvanlarınız üçün sakit və sevgi dolu groomer salonu. Yuma, kəsim, darama və tam baxım — hər biri sertifikatlı mütəxəssislər tərəfindən.",
+    "book": "Rezerv Et",
+    "viewServices": "Xidmətlərə bax",
+    "clientsLabel": "Müştəri",
+    "ratingLabel": "Reytinq",
+    "expLabel": "Təcrübə",
+    "clientsValue": "1 200+",
+    "ratingValue": "4.9/5",
+    "expValue": "6 il"
+  },
+  "stats": {
+    "certified": "Sertifikatlı",
+    "groomers": "Groomerlər"
+  },
+  "services": {
+    "eyebrow": "Xidmətlər",
+    "title": "Bakıda it və pişik üçün grooming xidmətləri",
+    "subtext": "Bütün xidmətlər sertifikatlı groomerlər tərəfindən, heyvanınızın rahatlığı ön planda olmaqla göstərilir.",
+    "fromAZN": "-dən",
+    "learnMore": "Bu xidməti rezerv et",
+    "min": "dəq"
+  },
+  "process": {
+    "eyebrow": "Sadə proses",
+    "title": "Bakıda grooming necə işləyir?",
+    "subtext": "Heyvanınızın baxımını almaq çox asandır. Başdan sona nə gözlədiyinizi bilirsiniz.",
+    "step1Title": "Onlayn Rezerv Et",
+    "step1Body": "Xidmət seç, tarix və saat seç, heyvanının məlumatlarını daxil et — hamısı 2 dəqiqədən az vaxt aparır.",
+    "step2Title": "Gətir",
+    "step2Body": "Heyvanını salonumuza gətir. Hər heyvanı adıyla qarşılayır, ona rahat hiss etdiririk.",
+    "step3Title": "Biz Baxırıq",
+    "step3Body": "Sertifikatlı groomerlərimiz sevgi ilə işə başlayır. Bitəndə sizi SMS ilə xəbərdar edirik.",
+    "step4Title": "Al və Parılda",
+    "step4Body": "Heyvanın təzə, qıvrıcıq və göstərişə hazır! Evdə saxlamaq üçün ipuçları da veririk.",
+    "book": "Görüşünüzü Rezerv Edin"
+  },
+  "gallery": {
+    "eyebrow": "İşlərimiz",
+    "title": "Xoşbəxt, qıvrıl-qıvrıl müştərilər",
+    "seoTitle": "Grooming Nümunələri: Əvvəl və Sonra | Yumaq Pets Bakı",
+    "viewAll": "Hamısına bax",
+    "subtext": "Salondan çıxan bəzi müştərilərimiz. Hər şəkil sevgi ilə görülən bir işdir.",
+    "empty": "Hələ şəkil əlavə edilməyib.",
+    "seoDescription": "Poodle, pomeranian və digər cinslər üçün Yumaq grooming salonunun işlərindən real nümunələr. Bakı, Ceyhun Hacıbəyli 96."
+  },
+  "reviews": {
+    "eyebrow": "Sahiblərin sevgisi",
+    "title": "Grooming müştərilərimiz nə deyir?",
+    "subtext": "Google-dakı real rəylərimiz — müştərilərimizin təcrübəsi.",
+    "leaveReview": "Google-da rəy yazın"
+  },
+  "cta": {
+    "title": "İt və pişikinizin spa günü üçün hazırsınız?",
+    "subtext": "Onlayn rezervasiya 2 dəqiqə çəkir — xidməti, tarixi və saatı seç, qalanını biz edək.",
+    "book": "Görüşünüzü Rezerv Edin"
+  },
+  "contact": {
+    "eyebrow": "Əlaqə",
+    "title": "Groomer salonumuza gəlin",
+    "subtext": "Sualınız var? Formu doldurun və ya birbaşa zəng edin — komandamız tez cavab verir.",
+    "formTitle": "Mesaj göndər",
+    "name": "Adınız",
+    "email": "E-poçt",
+    "phone": "Telefon",
+    "message": "Mesaj",
+    "submit": "Mesaj göndər",
+    "sending": "Göndərilir...",
+    "success": "Təşəkkürlər! Sizinlə tezliklə əlaqə saxlayacağıq.",
+    "error": "Mesaj göndərilə bilmədi.",
+    "netError": "Şəbəkə xətası — bir az sonra yenidən cəhd edin.",
+    "follow": "Bizi izləyin"
+  },
+  "footer": {
+    "allRights": "Bütün hüquqlar qorunur."
+  },
+  "blog": {
+    "eyebrow": "Yumaq Bloq",
+    "title": "Xəbərlər, yeniliklər və məsləhətlər",
+    "seoTitle": "Grooming və Ev Heyvanı Qulluğu Məsləhətləri | Yumaq Blog",
+    "subtext": "Ev heyvanınızın qayğısı, qidalanması və sağlamlığı haqqında faydalı yazılar.",
+    "empty": "Hələ məqalə yoxdur — tezliklə ilk yazılarımız gələcək.",
+    "seoDescription": "İt və pişik tükünə qulluq, yuma, dırnaq və ilk grooming barədə groomerlərdən praktik məsləhətlər. Yumaq Pets, Bakı.",
+    "back": "Bloqa qayıt"
+  },
+  "blogNotFound": "Məqalə tapılmadı",
+  "meta": {
+    "title": "Bakıda İt və Pişik Grooming Salonu | Yumaq Pets",
+    "description": "Bakıda it və pişik üçün peşəkar grooming: yuma, saç kəsimi, dırnaq və qulaq baxımı. 20 AZN-dən. Sertifikatlı groomerlər, onlayn rezerv.",
+    "seoTitle": "Grooming Salonu Bakıda | İt və Pişik Pet Grooming Mərkəzi",
+    "seoDescription": "Bakıda grooming salonu və pet grooming mərkəzi: it və pişik üçün yuma, saç kəsimi, dırnaq və qulaq baxımı. 20 AZN-dən. Onlayn rezerv, hər gün 11:00–20:00."
+  },
+  "reserve": {
+    "title": "Rezerv et",
+    "subtitle": "Xidmət, tarix və vaxtı seçin — sizə uyğun boş slotları göstəririk."
+  }
+}

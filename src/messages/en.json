@@ -1,0 +1,125 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "how": "How It Works",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "blog": "Blog",
+    "contact": "Contact",
+    "book": "Book Now",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language"
+  },
+  "xidmetlerNav": {
+    "dogs": "For dogs",
+    "cats": "For cats",
+    "bath": "Bath & Brush",
+    "full": "Full grooming",
+    "cut": "Haircut",
+    "nails": "Nail trimming",
+    "ears": "Ear cleaning",
+    "first": "First grooming"
+  },
+  "hero": {
+    "badge": "Dog & cat grooming salon in Baku",
+    "titlePart1": "Dog & cat grooming salon in Baku —",
+    "titleAccent": "your pet deserves",
+    "titlePart2": "the very best.",
+    "subtext": "In the heart of Baku, a calm and caring grooming salon for your pets. Washing, cutting, brushing and full care — each by certified specialists.",
+    "book": "Book Now",
+    "viewServices": "View services",
+    "clientsLabel": "Clients",
+    "ratingLabel": "Rating",
+    "expLabel": "Experience",
+    "clientsValue": "1200+",
+    "ratingValue": "4.9/5",
+    "expValue": "6 yrs"
+  },
+  "stats": {
+    "certified": "Certified",
+    "groomers": "Groomers"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Grooming services for dogs and cats in Baku",
+    "subtext": "All services provided by certified groomers, always prioritizing your pet's comfort.",
+    "fromAZN": "from",
+    "learnMore": "Reserve this service",
+    "min": "min"
+  },
+  "process": {
+    "eyebrow": "Simple process",
+    "title": "How grooming works in Baku",
+    "subtext": "Getting your pet groomed is easy. Know what to expect from start to finish.",
+    "step1Title": "Book Online",
+    "step1Body": "Choose a service, pick the date and time, enter your pet's details — it all takes under 2 minutes.",
+    "step2Title": "Bring Your Pet",
+    "step2Body": "Bring your pet to our salon. We greet every pet by name and help them feel comfortable.",
+    "step3Title": "We Take Care",
+    "step3Body": "Our certified groomers start working with love. We'll notify you by SMS when done.",
+    "step4Title": "Pick Up & Shine",
+    "step4Body": "Your pet comes back fresh, fluffy and ready for the spotlight! We also share at-home care tips.",
+    "book": "Book your appointment"
+  },
+  "gallery": {
+    "eyebrow": "Our work",
+    "title": "Happy, fluffy clients",
+    "viewAll": "View all",
+    "subtext": "Some of our clients after their session. Every photo is a job done with love.",
+    "empty": "No photos added yet.",
+    "seoDescription": "Real examples from the Yumaq grooming salon: poodle, pomeranian and other breeds. Ceyhun Hacıbəyli st. 96, Baku.",
+    "seoTitle": "Grooming Examples: Before & After | Yumaq Pets Baku"
+  },
+  "reviews": {
+    "eyebrow": "Owners' love",
+    "title": "What do our grooming clients say?",
+    "subtext": "Our real Google reviews — our clients' experience.",
+    "leaveReview": "Write a review on Google"
+  },
+  "cta": {
+    "title": "Ready for your dog's and cat's spa day?",
+    "subtext": "Online booking takes 2 minutes — choose the service, date and time, we'll do the rest.",
+    "book": "Book Your Appointment"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Visit our groomer salon",
+    "subtext": "Have a question? Fill out the form or call us — our team responds quickly.",
+    "formTitle": "Send a message",
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send message",
+    "sending": "Sending...",
+    "success": "Thanks! We'll get back to you soon.",
+    "error": "Message could not be sent.",
+    "netError": "Network error — please try again shortly.",
+    "follow": "Follow us"
+  },
+  "footer": {
+    "allRights": "All rights reserved."
+  },
+  "blog": {
+    "eyebrow": "Yumaq Blog",
+    "title": "News, updates and tips",
+    "subtext": "Useful articles about the care, nutrition and health of your pet.",
+    "empty": "No articles yet — our first posts are coming soon.",
+    "seoDescription": "Practical advice from groomers on dog and cat coat care, bathing, nail trimming and first grooming. Yumaq Pets, Baku.",
+    "back": "Back to blog",
+    "seoTitle": "Pet Grooming Tips & Care Guides | Yumaq Blog"
+  },
+  "blogNotFound": "Article not found",
+  "meta": {
+    "title": "Dog & Cat Grooming Salon in Baku | Yumaq Pets",
+    "description": "Professional dog and cat grooming in Baku: bath, haircut, nail and ear care from 20 AZN. Certified groomers, online booking, open daily 11:00–20:00.",
+    "seoTitle": "Dog & Cat Grooming Salon in Baku | Yumaq Pets",
+    "seoDescription": "Professional dog and cat grooming in Baku: bath, haircut, nail and ear care from 20 AZN. Certified groomers, online booking, open daily 11:00–20:00."
+  },
+  "reserve": {
+    "title": "Book an appointment",
+    "subtitle": "Pick a service, date and time — we'll show you available slots."
+  }
+}

@@ -61,33 +61,6 @@ const SERVICES = [
   },
 ];
 
-const TESTIMONIALS = [
-  {
-    name: "Aytən M.",
-    role: "Maks, Qızıl Retriever",
-    rating: 5,
-    content:
-      "Əla xidmət! Maks evə jurnal üzündən çıxmış kimi qayıtdı. Komanda ona çox həssas yanaşdı — adətən qrumerdə narahat olur, amma bu dəfə tamamilə rahat idi.",
-    order: 1,
-  },
-  {
-    name: "Tural K.",
-    role: "Luna, Pudel Qarışığı",
-    rating: 5,
-    content:
-      "Qonşumun tövsiyəsi ilə gəldim və çox məmnun qaldım. Lunanın tükü bu qədər gözəl heç vaxt olmamışdı. Onlayn rezervasiya çox rahat idi.",
-    order: 2,
-  },
-  {
-    name: "Nigar R.",
-    role: "Biskvit, Şih-tzu",
-    rating: 5,
-    content:
-      "Biskvit kaprizdir amma o belə bəyəndi! İlk Baxım paketi çox düşünülmüşdü — indi özü salon görəndə sevinir. Tam 10/10 tövsiyə edirəm.",
-    order: 3,
-  },
-];
-
 /** Qalereya üçün real foto yoxdur — yer tutucu SVG-lər istifadə olunur. */
 const GALLERY = Array.from({ length: 6 }, (_, i) => ({
   title: `İşimiz #${i + 1}`,
@@ -105,16 +78,6 @@ async function seed() {
     }
     await db.orm.public.Service.create(s);
     console.log(`+ xidmət: ${s.name}`);
-  }
-
-  const testimonialCount = (await db.orm.public.Testimonial.select("id").all()).length;
-  if (testimonialCount === 0) {
-    for (const t of TESTIMONIALS) {
-      await db.orm.public.Testimonial.create(t);
-      console.log(`+ rəy: ${t.name}`);
-    }
-  } else {
-    console.log(`= rəylər mövcuddur (${testimonialCount})`);
   }
 
   const galleryCount = (await db.orm.public.Gallery.select("id").all()).length;

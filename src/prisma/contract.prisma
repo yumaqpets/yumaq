@@ -25,7 +25,11 @@ model AdminUser {
   email     String @unique
   name      String?
   password  String
-  role      String @default("admin")
+  role      String @default("admin")   // "admin" | "groomer"
+  groomerId String?                     // groomer roludursa bağlı Groomer qeydi
+  active    Boolean @default(true)
+
+  groomer   Groomer? @relation(fields: [groomerId], references: [id], onDelete: SetNull)
 
   createdAt temporal.CreatedAt
   updatedAt temporal.UpdatedAt
@@ -52,9 +56,50 @@ model Service {
   @@index([active, order])
 }
 
+// ─── Groomer-lər (komanda) ──────────────────────────────────────────────────
+// Hər groomer öz hesabıyla girir və yalnız öz rezervlərini görür.
+
+model Groomer {
+  id        String       @id @onCreate(uuid(7))
+  name      String
+  email     String?      @unique
+  color     String?      // təqvim bloklarının rəngi (#hex)
+  active    Boolean      @default(true)
+  order     Int          @default(0)
+
+  appointments Appointment[]
+  accounts      AdminUser[]
+
+  createdAt temporal.CreatedAt
+  updatedAt temporal.UpdatedAt
+
+  @@index([active, order])
+}
+
+// ─── Müştərilər (CRM) ───────────────────────────────────────────────────────
+// Telefon üzrə unikal — eyni sahibin bütün ziyarətləri bir profile toplanır.
+
+model Customer {
+  id        String       @id @onCreate(uuid(7))
+  name      String
+  phone     String       @unique
+  email     String?
+  petName   String?
+  petType   String?
+  petBreed  String?
+  notes     String?       // groomer qeydləri (tül, davranış və s.)
+
+  appointments Appointment[]
+
+  createdAt temporal.CreatedAt
+  updatedAt temporal.UpdatedAt
+
+  @@index([phone])
+  @@index([name])
+}
+
 // ─── Rezervasiyalar ─────────────────────────────────────────────────────────
-// Qeyd: saytda rezervasiya formu YOXDUR (xarici linkə yönləndirilir).
-// Bu cədvəl xarici platformadan gələcək / əl ilə daxil ediləcək qeydlər üçündür.
+// Saytda onlayn rezerv forması (24/7) + CRM: komanda təqvimi, WhatsApp xatırlatma.
 
 model Appointment {
   id        String            @id @onCreate(uuid(7))
@@ -64,6 +109,11 @@ model Appointment {
   petName   String?
   petType   String?
 
+  groomerId String?
+  groomer   Groomer?          @relation(fields: [groomerId], references: [id], onDelete: SetNull)
+  customerId String?
+  customer  Customer?         @relation(fields: [customerId], references: [id], onDelete: SetNull)
+
   serviceId String?
   service   Service?          @relation(fields: [serviceId], references: [id], onDelete: SetNull)
 
@@ -72,11 +122,13 @@ model Appointment {
   notes     String?
   status    AppointmentStatus @default(pending)
   source    ContactSource     @default(web)
+  whatsappSentAt DateTime?     // xatırlatma göndərilmə tarixi (WhatsApp)
 
   createdAt temporal.CreatedAt
   updatedAt temporal.UpdatedAt
 
   @@index([date, timeSlot])
+  @@index([groomerId, date])
   @@index([email])
   @@index([status])
 }
@@ -117,6 +169,48 @@ model Contact {
   message   String
   read      Boolean  @default(false)
   createdAt temporal.CreatedAt
+}
+
+// ─── Blog məqalələri (SEO) ──────────────────────────────────────────────────
+
+model BlogPost {
+  id          String            @id @onCreate(uuid(7))
+  title       String
+  slug        String            @unique
+  excerpt     String?           // axtarış nəticələrində qısa mətn
+  content     String            // məqalə mətni (markdown/html) — az dilində
+  imageUrl    String?
+  author      String?
+  publishedAt temporal.CreatedAt
+  active      Boolean           @default(true)
+  seoTitle    String?
+  seoDescription String?
+  createdAt   temporal.CreatedAt
+  updatedAt   temporal.UpdatedAt
+
+  translations BlogPostTranslation[]
+
+  @@index([active, publishedAt])
+  @@index([slug])
+}
+
+// Blog məqalələrinin EN/RU tərcümələri (az məzmun BlogPost.content-də qalır).
+model BlogPostTranslation {
+  id          String  @id @onCreate(uuid(7))
+  postId      String
+  post        BlogPost @relation(fields: [postId], references: [id], onDelete: Cascade)
+  locale      String  // "en" | "ru"
+  title       String
+  excerpt     String?
+  content     String
+  seoTitle    String?
+  seoDescription String?
+
+  createdAt   temporal.CreatedAt
+  updatedAt   temporal.UpdatedAt
+
+  @@unique([postId, locale])
+  @@index([postId])
 }
 
 // ─── Sayt parametrləri (key/value) ──────────────────────────────────────────

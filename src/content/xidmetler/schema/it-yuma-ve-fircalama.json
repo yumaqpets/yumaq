@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "İt yuma və fırçalama Bakıda",
+    "serviceType": "İt grooming: yuma və fırçalama",
+    "description": "Bakıda itlər üçün yuma və fırçalama: premium şampun, kondisioner, tam qurutma və darama. 20 AZN-dən, 45 dəq. Onlayn rezerv edin.",
+    "url": "https://yumaqpets.az/xidmetler/it-grooming/yuma-ve-fircalama",
+    "provider": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Bakı"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "AZN",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 20,
+        "priceCurrency": "AZN"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "İti nə qədər tez-tez yumaq lazımdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tük növündən və həyat tərzindən asılıdır. Çox itlər üçün təxminən 3–6 həftədə bir kifayətdir. Dəqiq tezliyi groomer itin tükünə baxıb tövsiyə edə bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Yuma və fırçalama ilə tam grooming arasında nə fərq var?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yuma və fırçalama təmizlik və daramanı əhatə edir. Tam grooming buna əlavə olaraq saç kəsimi, dırnaq kəsimi və qulaq təmizliyini də daxil edir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "İtdə düyünlər varsa nə olur?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yüngül düyünlər açılır. Dəriyə yapışmış sıx düyünlər itə ağrı verə bilər, belə halda groomer təhlükəsiz kəsim təklif edə bilər. Bu zaman qiymət dəyişə bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Xidmət neçə vaxt aparır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 45 dəqiqə. Tükün sıxlığından və düyünlənmə dərəcəsindən asılı olaraq dəyişə bilər."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "İtlər üçün",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Yuma və fırçalama",
+        "item": "https://yumaqpets.az/xidmetler/it-grooming/yuma-ve-fircalama"
+      }
+    ]
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Pişik grooming Bakıda: tük darama, yuma, dırnaq və qulaq baxımı",
+    "description": "Bakıda pişik grooming salonu: tük darama, yuma, dırnaq və qulaq baxımı, ilk baxım. 20 AZN-dən. Sakit mühit, sertifikatlı groomerlər, onlayn rezerv.",
+    "url": "https://yumaqpets.az/xidmetler/pisik-grooming",
+    "inLanguage": "az",
+    "isPartOf": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/yuma-ve-fircalama"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/tam-grooming"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/sac-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/dirnaq-kesimi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/qulaq-temizlenmesi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://yumaqpets.az/xidmetler/pisik-grooming/ilk-baxim"
+        }
+      ]
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Bakıda pişik grooming neçəyədir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yumaq salonunda pişik üçün baxım 20 AZN-dən (yuma və fırçalama), tam grooming isə 40 AZN-dən başlayır. Dəqiq qiymət tükün uzunluğundan və vəziyyətindən asılıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişiyi nə qədər tez-tez yumaq lazımdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Çox pişiyə mütəmadi yuma lazım deyil, çünki özlərini təmizləyirlər. Uzun tüklü və ya çirklənmiş tüklü pişiklərə vaxtaşırı peşəkar yuma və darama lazım ola bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişiyin dırnağını kəsmək ona zərər verirmi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Düzgün edildikdə yox. Yalnız dırnağın uc hissəsi kəsilir. Qan damarına çatmamaq üçün təcrübə lazımdır, buna görə peşəkar baxım daha etibarlıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişik stresli olarsa nə olacaq?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Heyvanın rahatlığı bizim üçün ön plandadır. Pişiyin davranışını nəzərə alaraq prosesi sakit və tədricən aparırıq. Əvvəlcədən pişiyin xüsusiyyətləri haqqında məlumat versəniz, bu kömək edir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişiyi groomerə aparmazdan əvvəl nə etməliyəm?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Daşıyıcıda gətirin, əvvəlki təcrübə və həssas nöqtələr haqqında məlumat verin. Pişik xəstədirsə, əvvəlcə baytara müraciət edin."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Pişiklər üçün",
+        "item": "https://yumaqpets.az/xidmetler/pisik-grooming"
+      }
+    ]
+  }
+]

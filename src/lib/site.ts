@@ -1,9 +1,9 @@
 /**
  * Sayt üzrə ümumi konfiqurasiya.
  *
- * VACİB: Rezervasiya səhifəsi (`/reserve`) bu layihədə YOXDUR və yaradılmayacaq.
- * Saytdakı bütün "Rezerv Et" düymələri xarici rezervasiya platformasına
- * (`RESERVE_URL`) yönləndirir. Bu qərar layihə sahibi tərəfindən verilib.
+ * Rezervasiya XARİCİ platformada aparılır: bütün "Rezerv Et" düymələri
+ * `RESERVE_URL` (Rezneed) ünvanına, yeni tabda işarə edir. Daxili rezerv
+ * forması yoxdur.
  */
 export const RESERVE_URL = "https://link.rezneed.com/yumaqpets";
 
@@ -13,12 +13,18 @@ export const site = {
   /** Loqotip mətni (sonunda nöqtə dizayna uyğundur). */
   brand: "Yumaq.",
   description:
-    "Bakıda ev heyvanları üçün qrumer salonu — yuma, kəsim, darama və tam baxım xidmətləri.",
+    "Bakıda ev heyvanları üçün groomer salonu — yuma, kəsim, darama və tam baxım xidmətləri.",
   url: process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000",
-  /** Xarici rezervasiya linki — düymələrdən yalnız bu istifadə olunur. */
-  reserveUrl: RESERVE_URL,
+  /**
+   * Əlaqə telefon nömrəsi (WhatsApp da bu nömrəyə gedir):
+   * +994 55 391 65 25 → wa.me/994553916525
+   */
+  phoneDisplay: "+994 55 391 65 25",
+  phoneRaw: "994553916525",
+  whatsappUrl: "https://wa.me/994553916525",
   social: {
-    instagram: "https://instagram.com/yumaqpets",
+    instagram: "https://www.instagram.com/yumaq.pets",
+    tiktok: "https://tiktok.com/@yumaq.pets",
   },
 } as const;
 
@@ -28,5 +34,6 @@ export const NAV_LINKS = [
   { href: "/#nece-isleyir", label: "Necə İşləyir" },
   { href: "/#qalereya", label: "Qalereya" },
   { href: "/#reyler", label: "Rəylər" },
+  { href: "/blog", label: "Blog" },
   { href: "/#elaqe", label: "Əlaqə" },
 ] as const;

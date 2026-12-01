@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Pişik tam grooming Bakıda",
+    "serviceType": "Pişik grooming: tam grooming",
+    "description": "Bakıda pişik üçün tam grooming: yuma, qurutma, tük baxımı, dırnaq və qulaq təmizliyi. 40 AZN-dən, 90 dəq. Onlayn rezerv edin.",
+    "url": "https://yumaqpets.az/xidmetler/pisik-grooming/tam-grooming",
+    "provider": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Bakı"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "AZN",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 40,
+        "priceCurrency": "AZN"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pişik tam grooming neçə vaxt aparır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 90 dəqiqə. Tükün uzunluğundan və düyünlənmə dərəcəsindən asılı olaraq dəyişə bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qiymət nədən asılıdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "40 AZN-dən başlayır. Dəqiq məbləğ tükün uzunluğundan və vəziyyətindən asılıdır."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Hər pişiyə tam grooming lazımdırmı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Xeyr. Qısa tüklü sağlam pişiklərə adətən daha sadə baxım kifayət edir. Uzun tüklü və düyünlənməyə meylli pişiklərə isə daha tez-tez lazım ola bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişiyi nə ilə gətirmək lazımdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Daşıyıcıda (carrier). Bu həm pişik üçün, həm də yol zamanı təhlükəsizlik üçün vacibdir."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Pişiklər üçün",
+        "item": "https://yumaqpets.az/xidmetler/pisik-grooming"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Tam grooming",
+        "item": "https://yumaqpets.az/xidmetler/pisik-grooming/tam-grooming"
+      }
+    ]
+  }
+]

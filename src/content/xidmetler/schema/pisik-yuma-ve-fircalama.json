@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Pişik yuma və fırçalama Bakıda",
+    "serviceType": "Pişik grooming: yuma və fırçalama",
+    "description": "Bakıda pişik yuma və fırçalama: pişik üçün şampun, kondisioner, qurutma və darama. 20 AZN-dən, 45 dəq. Onlayn rezerv edin.",
+    "url": "https://yumaqpets.az/xidmetler/pisik-grooming/yuma-ve-fircalama",
+    "provider": {
+      "@id": "https://yumaqpets.az/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Bakı"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "AZN",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": 20,
+        "priceCurrency": "AZN"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pişiyi nə qədər tez-tez yumaq lazımdır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sağlam, qısa tüklü pişiklərə adətən mütəmadi yuma lazım deyil. Uzun tüklü və ya çirklənmiş tüklü pişiklərə vaxtaşırı peşəkar yuma və darama lazım ola bilər."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişiyi evdə yumaq olarmı?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mümkündür, amma pişiklər stressə həssasdır və yalnız pişik üçün nəzərdə tutulmuş vasitələrlə yumaq lazımdır. Çətinlik olarsa, groomerə müraciət edin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pişik stres keçirərsə nə olacaq?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Heyvanın rahatlığı ön plandadır. Pişiyin davranışını nəzərə alaraq proses sakit və tədricən aparılır. Əvvəlcədən pişiyin xüsusiyyətləri haqqında məlumat vermək kömək edir."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Xidmət neçə vaxt aparır?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Təxminən 45 dəqiqə."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Yumaq",
+        "item": "https://yumaqpets.az/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Xidmətlər",
+        "item": "https://yumaqpets.az/xidmetler"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Pişiklər üçün",
+        "item": "https://yumaqpets.az/xidmetler/pisik-grooming"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Yuma və fırçalama",
+        "item": "https://yumaqpets.az/xidmetler/pisik-grooming/yuma-ve-fircalama"
+      }
+    ]
+  }
+]

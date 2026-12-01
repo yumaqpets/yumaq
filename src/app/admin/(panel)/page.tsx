@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getServerSession } from "next-auth";
+import { redirect } from "next/navigation";
 import { authOptions } from "@/lib/auth";
 import { db } from "@/prisma/db";
 
@@ -22,6 +23,13 @@ export const instant = false;
 
 export default async function AdminDashboardPage() {
   const session = await getServerSession(authOptions);
+  // Authsız: dashboard məlumatları göstərilməsin
+  if (!session?.user) return null;
+  // Groomer yalnız öz təqviminə keçir
+  if ((session.user.role ?? "admin") === "groomer") {
+    redirect("/admin/calendar");
+  }
+
   const c = await counts();
   const cards = [
     { label: "Xidmətlər", value: c.services, href: "/admin/services", color: "bg-brand-navy" },
