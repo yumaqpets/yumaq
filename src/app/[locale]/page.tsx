@@ -6,6 +6,7 @@ import { GallerySection } from "@/components/gallery";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { CtaBand } from "@/components/cta-band";
 import { HomeSeoBlock } from "@/components/home-seo-block";
+import { hasHomeSeoBlock } from "@/lib/home-seo-block";
 import { SiteFooter } from "@/components/site-footer";
 import { getGallery, getServices, getSettings } from "@/lib/data";
 import { setRequestLocale } from "next-intl/server";
@@ -97,8 +98,8 @@ export default async function HomePage({
       <main className="flex-1">
         <Hero />
         <ServicesSection services={services} />
-        {/* Görünən SEO mətn bloku — yalnız AZ (EN/RU tərcüməsi yoxdur, anchor-lar AZ-a aparır) */}
-        {locale === "az" && <HomeSeoBlock />}
+        {/* Görünən SEO mətn bloku — AZ və EN (RU üçün məzmun faylı hələ yoxdur) */}
+        {hasHomeSeoBlock(locale) && <HomeSeoBlock locale={locale} />}
         <ProcessSection />
         <GallerySection items={gallery} />
         <TestimonialsSection />
