@@ -12,10 +12,10 @@ export const urlOf = (path: string) => `${BASE_URL}${path}`;
 export const BUSINESS_NAME = "Yumaq Grooming Center";
 
 /**
- * TODO (sahib üçün): Google Maps / Business Profile URL yoxdur — `sameAs` və
- * `hasMap` üçün sahib tərəfindən verilməlidir. Uydurulmur.
+ * Google Maps / Business Profile ünvanı (sahib verib; izləmə parametri `?g_st=` çıxarılıb).
+ * `sameAs` və `hasMap` üçün istifadə olunur.
  */
-export const GOOGLE_MAPS_URL: string | null = null;
+export const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/2ZZLPDq2w3ydwCSt9";
 
 /** LocalBusiness sxemi — ünvan, telefon, iş saatları, qiymət aralığı, sameAs. */
 export function localBusinessSchema(locale: "az" | "en" | "ru") {
@@ -33,7 +33,8 @@ export function localBusinessSchema(locale: "az" | "en" | "ru") {
     priceRange: "10-40 AZN",
     email: "yumaqpetshop@gmail.com",
     areaServed: { "@type": "City", name: "Baku" },
-    sameAs: [site.social.instagram, site.social.tiktok],
+    sameAs: [site.social.instagram, site.social.tiktok, GOOGLE_MAPS_URL],
+    hasMap: GOOGLE_MAPS_URL,
     address: {
       "@type": "PostalAddress",
       streetAddress: "Ceyhun Hacıbəyli küç. 96",
