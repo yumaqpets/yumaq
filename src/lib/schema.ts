@@ -29,7 +29,7 @@ export function localBusinessSchema(locale: "az" | "en" | "ru") {
     alternateName: ["Yumaq", "Yumaq Pets"],
     image: [`${urlOf("/images/yumaq-logo.png")}`],
     url,
-    telephone: site.phoneRaw,
+    telephone: `+${site.phoneRaw}`, // E.164 (phoneRaw plussuzdur)
     priceRange: "10-40 AZN",
     email: "yumaqpetshop@gmail.com",
     areaServed: { "@type": "City", name: "Baku" },
