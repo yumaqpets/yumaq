@@ -9,6 +9,7 @@ import { XIDMETLER_NAV } from "@/lib/xidmetler-nav";
 export async function SiteFooter({ settings }: { settings: Record<string, string> }) {
   const t = await getTranslations();
   const nav = [
+    { href: "/haqqimizda", key: "nav.about" },
     { href: "/#nece-isleyir", key: "nav.how" },
     { href: "/#qalereya", key: "nav.gallery" },
     { href: "/#reyler", key: "nav.reviews" },

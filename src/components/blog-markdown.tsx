@@ -23,12 +23,25 @@ export function BlogMarkdown({
             // Daxili nisbi linklər → locale-aware Link (yalnız lokalizasiya açıq olduqda)
             if (localizeLinks && href?.startsWith("/")) {
               return (
-                <Link href={href as any} locale={locale as any} className="font-semibold underline underline-offset-2">
+                <Link
+                  href={href as Parameters<typeof Link>[0]["href"]}
+                  locale={locale as Parameters<typeof Link>[0]["locale"]}
+                  className="font-semibold underline underline-offset-2"
+                >
                   {children}
                 </Link>
               );
             }
-            return <a href={href}>{children}</a>;
+            // Xarici linklər (rezerv, sosial) — yeni tabda, noopener ilə
+            const external = href?.startsWith("http") || href?.startsWith("//");
+            return (
+              <a
+                href={href}
+                {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+              >
+                {children}
+              </a>
+            );
           },
           table: ({ children }) => (
             <table className="my-5 w-full border-collapse text-sm">{children}</table>
