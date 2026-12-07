@@ -5,19 +5,35 @@ import { site } from "./site";
 export const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || "https://yumaqpets.az";
 export const urlOf = (path: string) => `${BASE_URL}${path}`;
 
-/** LocalBusiness sxemi — ünvan, telefon, iş saatları, qiymət aralığı. */
+/**
+ * Bütün sxemlərdə istifadə edilən vahid biznes adı (sahib təsdiqləyib).
+ * Görünən nav/loqo üçün `site.name` ("Yumaq") dəyişmir — yalnız structured data.
+ */
+export const BUSINESS_NAME = "Yumaq Grooming Center";
+
+/**
+ * TODO (sahib üçün): Google Maps / Business Profile URL yoxdur — `sameAs` və
+ * `hasMap` üçün sahib tərəfindən verilməlidir. Uydurulmur.
+ */
+export const GOOGLE_MAPS_URL: string | null = null;
+
+/** LocalBusiness sxemi — ünvan, telefon, iş saatları, qiymət aralığı, sameAs. */
 export function localBusinessSchema(locale: "az" | "en" | "ru") {
-  const name = site.name;
+  const name = BUSINESS_NAME;
   const url = urlOf("/");
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${url}#business`,
     name,
+    alternateName: ["Yumaq", "Yumaq Pets"],
     image: [`${urlOf("/images/yumaq-logo.png")}`],
     url,
-    telephone: "+994553916525",
+    telephone: site.phoneRaw,
     priceRange: "10-40 AZN",
+    email: "yumaqpetshop@gmail.com",
+    areaServed: { "@type": "City", name: "Baku" },
+    sameAs: [site.social.instagram, site.social.tiktok],
     address: {
       "@type": "PostalAddress",
       streetAddress: "Ceyhun Hacıbəyli küç. 96",
@@ -91,14 +107,14 @@ export function articleSchema(opts: {
       ? {
           author: {
             "@type": "Organization",
-            name: "Yumaq Pets",
+            name: BUSINESS_NAME,
             url: BASE_URL,
           },
         }
       : {}),
     publisher: {
       "@type": "Organization",
-      name: site.name,
+      name: BUSINESS_NAME,
       logo: { "@type": "ImageObject", url: `${urlOf("/images/yumaq-logo.png")}` },
     },
     ...(opts.locale ? { inLanguage: opts.locale } : {}),
@@ -251,4 +267,23 @@ export function extractMinPrice(content: string): number | null {
   let m = content.match(/Qiymət\s+\*\*(\d+)\s*AZN-dən\*\*/);
   if (!m) m = content.match(/(\d+)\s*AZN-dən/);
   return m ? parseInt(m[1], 10) : null;
+}
+
+/** AboutPage JSON-LD — mövcud LocalBusiness @id-nə (https://yumaqpets.az/#business) bağlanır. */
+export function aboutPageSchema(opts: {
+  url: string;
+  name: string;
+  description?: string;
+  locale?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: opts.name,
+    description: opts.description ?? undefined,
+    url: opts.url,
+    mainEntity: { "@id": `${BASE_URL}/#business` },
+    ...(opts.locale ? { inLanguage: opts.locale } : {}),
+    isPartOf: { "@id": `${BASE_URL}/#business` },
+  };
 }
