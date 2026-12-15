@@ -27,7 +27,7 @@ export async function GalleryGrid({ items }: { items: GalleryItem[] }) {
 
 export async function GallerySection({ items }: { items: GalleryItem[] }) {
   const t = await getTranslations();
-  const visible = items.slice(0, 5);
+  const visible = items.slice(0, 8);
 
   return (
     <section id="qalereya" className="bg-brand-sand py-20">

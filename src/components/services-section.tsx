@@ -89,6 +89,16 @@ const BOOK_CTA: Record<string, string> = {
   ru: "Записаться на услугу ›",
 };
 
+// Xidmət kartı şəkilləri — hər xidmətə uyğun (public/images/services/).
+const SERVICE_IMAGES: Record<string, string> = {
+  "tam-baxim": "/images/services/tam-baxim.png",
+  "sac-kesimi-ve-stil": "/images/services/sac-kesimi-ve-stil.png",
+  "tuyulma-ve-fircalama": "/images/services/tuyulma-ve-fircalama.png",
+  "dirnaq-kesimi": "/images/services/dirnaq-kesimi.png",
+  "qulaq-temizlenmesi": "/images/services/qulaq-temizlenmesi.png",
+  "ilk-baxim-korpe": "/images/services/ilk-baxim-korpe.png",
+};
+
 const SECTION_LINKS: Record<string, { all: string; dog: string; cat: string }> = {
   az: { all: "Bütün xidmətlər →", dog: "İt grooming →", cat: "Pişik grooming →" },
   en: { all: "All services →", dog: "Dog grooming →", cat: "Cat grooming →" },
@@ -125,35 +135,46 @@ export async function ServicesSection({ services }: { services: Service[] }) {
             return (
               <article
                 key={service.id}
-                className="flex flex-col rounded-3xl border border-brand-navy/8 bg-brand-sand p-7 transition hover:border-brand-teal/40 hover:shadow-lg"
+                className="flex flex-col overflow-hidden rounded-3xl border border-brand-navy/8 bg-brand-sand transition hover:border-brand-teal/40 hover:shadow-lg"
               >
-                <h3 className="text-xl font-bold text-brand-navy">{name}</h3>
-
-                <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
-                  {service.price && (
-                    <span className="rounded-full bg-brand-navy px-3 py-1 font-semibold text-white">
-                      {Number(service.price).toFixed(0)} AZN {t("services.fromAZN")}
-                    </span>
-                  )}
-                  {service.durationMin && (
-                    <span className="text-brand-navy/55">{service.durationMin} {t("services.min")}</span>
-                  )}
-                </div>
-
-                {description && (
-                  <p className="mt-5 flex-1 text-sm leading-relaxed text-brand-navy/65">
-                    {description}
-                  </p>
+                {SERVICE_IMAGES[service.slug] && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={SERVICE_IMAGES[service.slug]}
+                    alt={name}
+                    className="aspect-[16/9] w-full object-cover"
+                    loading="lazy"
+                  />
                 )}
+                <div className="flex flex-1 flex-col p-7">
+                  <h3 className="text-xl font-bold text-brand-navy">{name}</h3>
 
-                <a
-                  href={RESERVE_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-7 text-sm font-semibold text-brand-orange transition hover:underline"
-                >
-                  {bookCta}
-                </a>
+                  <div className="mt-4 flex flex-wrap items-center gap-3 text-sm">
+                    {service.price && (
+                      <span className="rounded-full bg-brand-navy px-3 py-1 font-semibold text-white">
+                        {Number(service.price).toFixed(0)} AZN {t("services.fromAZN")}
+                      </span>
+                    )}
+                    {service.durationMin && (
+                      <span className="text-brand-navy/55">{service.durationMin} {t("services.min")}</span>
+                    )}
+                  </div>
+
+                  {description && (
+                    <p className="mt-5 flex-1 text-sm leading-relaxed text-brand-navy/65">
+                      {description}
+                    </p>
+                  )}
+
+                  <a
+                    href={RESERVE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-7 text-sm font-semibold text-brand-orange transition hover:underline"
+                  >
+                    {bookCta}
+                  </a>
+                </div>
               </article>
             );
           })}
