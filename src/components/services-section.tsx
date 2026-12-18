@@ -91,12 +91,12 @@ const BOOK_CTA: Record<string, string> = {
 
 // Xidmət kartı şəkilləri — hər xidmətə uyğun (public/images/services/).
 const SERVICE_IMAGES: Record<string, string> = {
-  "tam-baxim": "/images/services/tam-baxim.png",
-  "sac-kesimi-ve-stil": "/images/services/sac-kesimi-ve-stil.png",
-  "tuyulma-ve-fircalama": "/images/services/tuyulma-ve-fircalama.png",
-  "dirnaq-kesimi": "/images/services/dirnaq-kesimi.png",
-  "qulaq-temizlenmesi": "/images/services/qulaq-temizlenmesi.png",
-  "ilk-baxim-korpe": "/images/services/ilk-baxim-korpe.png",
+  "tam-baxim": "/images/services/tam-baxim.webp",
+  "sac-kesimi-ve-stil": "/images/services/sac-kesimi-ve-stil.webp",
+  "tuyulma-ve-fircalama": "/images/services/tuyulma-ve-fircalama.webp",
+  "dirnaq-kesimi": "/images/services/dirnaq-kesimi.webp",
+  "qulaq-temizlenmesi": "/images/services/qulaq-temizlenmesi.webp",
+  "ilk-baxim-korpe": "/images/services/ilk-baxim-korpe.webp",
 };
 
 const SECTION_LINKS: Record<string, { all: string; dog: string; cat: string }> = {
