@@ -17,6 +17,7 @@ export const BLOG_SLUGS = [
   "grooming-nedir-baki-da-qiymetler",
   "maltese-qulluq-tuk-yuma",
   "yorkshire-terrier-qulluq-tuk-sac-kesimi",
+  "groomer-kimdir-ne-is-gorur",
 ] as const;
 
 /** Hər blog slug-ının real lastmod (blog məzmunu yenilənəndə dəyişməlidir). */
@@ -35,6 +36,7 @@ export const BLOG_LASTMOD: Record<string, string> = {
   "grooming-nedir-baki-da-qiymetler": "2026-11-23",
   "maltese-qulluq-tuk-yuma": "2026-11-23",
   "yorkshire-terrier-qulluq-tuk-sac-kesimi": "2026-11-23",
+  "groomer-kimdir-ne-is-gorur": "2026-12-18",
 };
 
 // Xidmətlər bölməsi — tam yollar (15). Middleware bu listi istifadə edir ki,

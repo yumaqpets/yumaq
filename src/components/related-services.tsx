@@ -36,6 +36,7 @@ const RELATED: { slugs: string[]; href: string; anchor: Record<string, string> }
       "pet-barber-nedir-groomingden-ferqi",
       "grooming-nedir-baki-da-qiymetler",
       "baki-da-it-yuma-ve-baxim",
+      "groomer-kimdir-ne-is-gorur",
     ],
     href: "/xidmetler",
     anchor: { az: "Bütün xidmətlər", en: "All services", ru: "Все услуги" },
