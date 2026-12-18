@@ -22,9 +22,11 @@ export function BlogMarkdown({
           a: ({ href, children }) => {
             // Daxili nisbi linklər → locale-aware Link (yalnız lokalizasiya açıq olduqda)
             if (localizeLinks && href?.startsWith("/")) {
+              // Kontentdə artıq /en və ya /ru prefiksi varsa, çıxar ki, Link ikiqat əlavə etməsin
+              const bare = href.replace(/^\/(en|ru)(?=\/|$|[?#])/, "") || "/";
               return (
                 <Link
-                  href={href as Parameters<typeof Link>[0]["href"]}
+                  href={bare as Parameters<typeof Link>[0]["href"]}
                   locale={locale as Parameters<typeof Link>[0]["locale"]}
                   className="font-semibold underline underline-offset-2"
                 >
