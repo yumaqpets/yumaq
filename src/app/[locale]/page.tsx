@@ -12,7 +12,7 @@ import { getGallery, getServices, getSettings } from "@/lib/data";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { localBusinessSchema, jsonLd } from "@/lib/schema";
+import { localBusinessSchema, websiteSchema, jsonLd } from "@/lib/schema";
 import type { Metadata } from "next";
 
 export const instant = false;
@@ -78,7 +78,10 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const schema = jsonLd(localBusinessSchema(locale as "az" | "en" | "ru"));
+  const schema = jsonLd(
+    localBusinessSchema(locale as "az" | "en" | "ru"),
+    websiteSchema(locale as "az" | "en" | "ru"),
+  );
 
   const [services, gallery, settings] = await Promise.all([
     getServices(),
