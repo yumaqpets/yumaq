@@ -17,6 +17,21 @@ export const BUSINESS_NAME = "Yumaq Grooming Center";
  */
 export const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/2ZZLPDq2w3ydwCSt9";
 
+/** WebSite sxemi — brend adı (Yumaq Grooming Center) və alternativ adlar; yalnız ana səhifədə. */
+export function websiteSchema(locale: "az" | "en" | "ru") {
+  const url = urlOf("/");
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${url}#website`,
+    name: BUSINESS_NAME,
+    alternateName: ["Yumaq", "Yumaq Pets"],
+    url,
+    inLanguage: locale,
+    publisher: { "@id": `${url}#business` },
+  };
+}
+
 /** LocalBusiness sxemi — ünvan, telefon, iş saatları, qiymət aralığı, sameAs. */
 export function localBusinessSchema(locale: "az" | "en" | "ru") {
   const name = BUSINESS_NAME;
