@@ -21,7 +21,7 @@ const RELATED: { slugs: string[]; href: string; anchor: Record<string, string> }
     anchor: { az: "Bakıda pişik dırnaq kəsimi", en: "Cat nail trimming in Baku", ru: "Стрижка когтей кошке в Баку" },
   },
   {
-    slugs: ["baki-da-pisik-baximi-ve-yuma"],
+    slugs: ["baki-da-pisik-baximi-ve-yuma", "pisik-tuku-tokulmesi-nece-azaltmali"],
     href: "/xidmetler/pisik-grooming",
     anchor: { az: "Bakıda pişik grooming", en: "Cat grooming in Baku", ru: "Груминг кошек в Баку" },
   },
